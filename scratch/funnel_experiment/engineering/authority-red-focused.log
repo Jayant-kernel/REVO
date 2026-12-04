@@ -1,0 +1,59 @@
+FFF                                                                      [100%]
+================================== FAILURES ===================================
+_ test_candidate_cannot_cast_numeric_looking_segment_to_integer[saas_activation_payment-requirements0-signup] _
+
+oracle = <function saas_activation_payment at 0x000002C0B8B47240>
+requirements = {'year': 2025, 'funnel_steps': ['signup', 'trial', 'activation', 'payment']}
+status = 'signup'
+
+    @pytest.mark.parametrize("oracle,requirements,status", [
+        (saas_activation_payment, {"year": 2025, "funnel_steps": ["signup", "trial", "activation", "payment"]}, "signup"),
+        (expansion_total, {"year": 2025}, "eligible"),
+    ])
+    def test_candidate_cannot_cast_numeric_looking_segment_to_integer(oracle, requirements, status):
+        tables = {"account_funnel": [{"record_id": 1, "entity_id": 1, "group_key": "001",
+                                     "occurred_at": "2025-01-01 00:00:00", "sequence": 1,
+                                     "status": status, "amount": 0}]}
+        expected = oracle(requirements, tables)
+        result = compare(expected, ["group_key", "total_amount"], [[1, 0]], column_types=["INTEGER", "HUGEINT"])
+>       assert not result.match
+E       AssertionError: assert not True
+E        +  where True = ComparisonResult(comparison_version='2.0-typed', match=True, expected_rows=1, actual_rows=1, expected_columns=['group_...tol=1e-09, float_rel_tol=1e-07, column_names_case_sensitive=False, column_order_strict=True), differences=[], notes=[]).match
+
+tests\test_engineering_output_authority.py:18: AssertionError
+_ test_candidate_cannot_cast_numeric_looking_segment_to_integer[expansion_total-requirements1-eligible] _
+
+oracle = <function expansion_total at 0x000002C0B8B471A0>
+requirements = {'year': 2025}, status = 'eligible'
+
+    @pytest.mark.parametrize("oracle,requirements,status", [
+        (saas_activation_payment, {"year": 2025, "funnel_steps": ["signup", "trial", "activation", "payment"]}, "signup"),
+        (expansion_total, {"year": 2025}, "eligible"),
+    ])
+    def test_candidate_cannot_cast_numeric_looking_segment_to_integer(oracle, requirements, status):
+        tables = {"account_funnel": [{"record_id": 1, "entity_id": 1, "group_key": "001",
+                                     "occurred_at": "2025-01-01 00:00:00", "sequence": 1,
+                                     "status": status, "amount": 0}]}
+        expected = oracle(requirements, tables)
+        result = compare(expected, ["group_key", "total_amount"], [[1, 0]], column_types=["INTEGER", "HUGEINT"])
+>       assert not result.match
+E       AssertionError: assert not True
+E        +  where True = ComparisonResult(comparison_version='2.0-typed', match=True, expected_rows=1, actual_rows=1, expected_columns=['group_...tol=1e-09, float_rel_tol=1e-07, column_names_case_sensitive=False, column_order_strict=True), differences=[], notes=[]).match
+
+tests\test_engineering_output_authority.py:18: AssertionError
+____________ test_empty_oracle_output_still_declares_column_types _____________
+
+    def test_empty_oracle_output_still_declares_column_types():
+        expected = saas_activation_payment({"year": 2025, "funnel_steps": ["signup", "trial", "activation", "payment"]}, {"account_funnel": []})
+>       assert expected.column_types == ["VARCHAR", "HUGEINT"]
+E       AssertionError: assert [] == ['VARCHAR', 'HUGEINT']
+E         
+E         Right contains 2 more items, first extra item: 'VARCHAR'
+E         Use -v to get more diff
+
+tests\test_engineering_output_authority.py:23: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_engineering_output_authority.py::test_candidate_cannot_cast_numeric_looking_segment_to_integer[saas_activation_payment-requirements0-signup]
+FAILED tests/test_engineering_output_authority.py::test_candidate_cannot_cast_numeric_looking_segment_to_integer[expansion_total-requirements1-eligible]
+FAILED tests/test_engineering_output_authority.py::test_empty_oracle_output_still_declares_column_types
+3 failed in 0.37s
