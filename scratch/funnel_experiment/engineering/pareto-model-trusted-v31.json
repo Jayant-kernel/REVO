@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "scope": "external trusted integration anchor, not80 acceptance",
+  "membership_sha256": "b9e89cdc6950d8b697a055272409b0d49a4bbc5794ba00cfcbfeb904c833dc1e",
+  "lineage_sha256": "d1e9bf82485dadd42c3e66f07f000151bc77d867ea81b92cf59fa93391bb8151",
+  "physical_observations_sha256": "a080c7097c82f35a568802ea9d693aedbdc864f9ea3758eceaec8c0b31b06078",
+  "original_bindings_sha256": "df0c829ecf44717dc7cbe56ef30165ca5d0a1376dc952172d2973960aa9fb845",
+  "candidate_ids": [
+    "sql.subqueries.pareto_shipping.v1.5505da8aaef5.qwen3-8b.00.02876080a37c"
+  ],
+  "files": {
+    "lineage.json": "d1e9bf82485dadd42c3e66f07f000151bc77d867ea81b92cf59fa93391bb8151",
+    "membership.json": "b9e89cdc6950d8b697a055272409b0d49a4bbc5794ba00cfcbfeb904c833dc1e",
+    "original-artifact-bindings.json": "df0c829ecf44717dc7cbe56ef30165ca5d0a1376dc952172d2973960aa9fb845",
+    "physical-observations.json": "a080c7097c82f35a568802ea9d693aedbdc864f9ea3758eceaec8c0b31b06078",
+    "snapshot.json": "c71daa9a39b50bf0b43fe5e0ae56b9e5ae7f304543dcb76e860ef82079da9f45",
+    "artifacts/sql.subqueries.pareto_shipping.v1.5505da8aaef5.qwen3-8b.00.02876080a37c.raw.txt": "d1522993d1f12325f1ad8b90f3f741a8ac44e8ef19a834f280e8d1894143b075",
+    "artifacts/sql.subqueries.pareto_shipping.v1.5505da8aaef5.qwen3-8b.00.02876080a37c.sql": "c4c20237796fe2fcd123e546004f90e7ce59c4d3b19583d5296393c3479ffd23",
+    "golden_records/sql.subqueries.pareto_shipping.v1.5505da8aaef5.qwen3-8b.00.02876080a37c.golden.json": "dcd18fc9cc25dd56f6c40ee6bd1137f96dc64dcdac4d085a2108af4bf9e3d42d",
+    "original/runs/company-pareto-shipping-cpu-v30-001/protocol-binding.json": "d0a3b6c480aa2001e009d7866e3453e0c4a9337b3c717325b35975e62ecb58b1",
+    "original/runs/company-pareto-shipping-cpu-v30-001/protocol.json": "a5129ae209fb293e1685066f30144943ef933130cb124cd0a9506cfd6292f7db",
+    "original/runs/company-pareto-shipping-cpu-v30-001/attempt-000/generation.json": "e51753346a5b851039fd2a077da88a50f7a5cf7ed01ae58a5b106fa7910fccbe",
+    "original/runs/company-pareto-shipping-cpu-v30-001/attempt-000/http-response.json": "23d13cdff1f780708cb39cbf00c3330b7d10060229d1acf6bba659a61e2988c8",
+    "original/runs/company-pareto-shipping-cpu-v30-001/attempt-000/request.json": "a84c90a14190b07b520daa0c87c7d1f6c0186d0b6e71f6489ce82c452d99ffb2",
+    "original/scratch/funnel_experiment/engineering/pareto-model-pool-v31/000-execution.json": "1e655049430157786bbe86366ec8d07be2e84e723b3c61e956f30d4c9880a6b0",
+    "original/scratch/funnel_experiment/engineering/pareto-model-pool-v31/000-verification.json": "cb9fc7bc97df87245634aef29b4526a57d465f78d1147b6c012d047b6fe167cf"
+  }
+}
