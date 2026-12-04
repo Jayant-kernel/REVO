@@ -1,0 +1,127 @@
+{
+  "scope": "V25 qualification-capacity diagnostic; not product diversity or scoring evidence",
+  "readiness_sha256": "1ffb6c7bcce1a7ce16624eb88a339950680d65858c201c77f2023196f73b37e8",
+  "frozen_config_sha256": "612e004917b0d5e8b559a92c793e5111ea786e8dcaa9dd7860c49c33005cb9b0",
+  "families": [
+    {
+      "family": "aggregation",
+      "required_accepted_rows": 8,
+      "accepted_rows": 0,
+      "qualified_templates": 4,
+      "required_distinct_templates": 4,
+      "additional_qualified_templates_needed": 0,
+      "qualified_contracts": [
+        "sql.aggregation.fulfillment_sla_dashboard@1",
+        "sql.aggregation.manufacturing_line_scrap@1",
+        "sql.aggregation.support_sla_breaches@1",
+        "sql.aggregation.warehouse_throughput@2"
+      ]
+    },
+    {
+      "family": "cte",
+      "required_accepted_rows": 8,
+      "accepted_rows": 0,
+      "qualified_templates": 1,
+      "required_distinct_templates": 4,
+      "additional_qualified_templates_needed": 3,
+      "qualified_contracts": [
+        "sql.cte.order_line_reconciliation@1"
+      ]
+    },
+    {
+      "family": "deduplication",
+      "required_accepted_rows": 8,
+      "accepted_rows": 0,
+      "qualified_templates": 1,
+      "required_distinct_templates": 4,
+      "additional_qualified_templates_needed": 3,
+      "qualified_contracts": [
+        "sql.dedup.education_grade_revisions@2"
+      ]
+    },
+    {
+      "family": "funnel",
+      "required_accepted_rows": 8,
+      "accepted_rows": 0,
+      "qualified_templates": 1,
+      "required_distinct_templates": 4,
+      "additional_qualified_templates_needed": 3,
+      "qualified_contracts": [
+        "sql.funnel.saas_activation_payment@2"
+      ]
+    },
+    {
+      "family": "multi_joins",
+      "required_accepted_rows": 8,
+      "accepted_rows": 0,
+      "qualified_templates": 1,
+      "required_distinct_templates": 4,
+      "additional_qualified_templates_needed": 3,
+      "qualified_contracts": [
+        "sql.joins.logistics_final_leg@1"
+      ]
+    },
+    {
+      "family": "retention",
+      "required_accepted_rows": 8,
+      "accepted_rows": 0,
+      "qualified_templates": 1,
+      "required_distinct_templates": 4,
+      "additional_qualified_templates_needed": 3,
+      "qualified_contracts": [
+        "sql.retention.saas_repeat_payment@1"
+      ]
+    },
+    {
+      "family": "simple_joins",
+      "required_accepted_rows": 8,
+      "accepted_rows": 0,
+      "qualified_templates": 1,
+      "required_distinct_templates": 4,
+      "additional_qualified_templates_needed": 3,
+      "qualified_contracts": [
+        "sql.joins.saas_paid_invoices@1"
+      ]
+    },
+    {
+      "family": "subqueries",
+      "required_accepted_rows": 8,
+      "accepted_rows": 0,
+      "qualified_templates": 1,
+      "required_distinct_templates": 4,
+      "additional_qualified_templates_needed": 3,
+      "qualified_contracts": [
+        "sql.subqueries.exists@2"
+      ]
+    },
+    {
+      "family": "temporal",
+      "required_accepted_rows": 8,
+      "accepted_rows": 0,
+      "qualified_templates": 1,
+      "required_distinct_templates": 4,
+      "additional_qualified_templates_needed": 3,
+      "qualified_contracts": [
+        "sql.temporal.clinic_weekly_visits@1"
+      ]
+    },
+    {
+      "family": "window_functions",
+      "required_accepted_rows": 8,
+      "accepted_rows": 0,
+      "qualified_templates": 1,
+      "required_distinct_templates": 4,
+      "additional_qualified_templates_needed": 3,
+      "qualified_contracts": [
+        "sql.windows.media_previous_play@1"
+      ]
+    }
+  ],
+  "qualified_templates": 13,
+  "additional_qualified_templates_needed": 27,
+  "accepted_records": 0,
+  "required_records": 80,
+  "materially_distinct_instructions": "NOT_ESTABLISHED",
+  "required_distinct_instructions": 40,
+  "schema_domain_construct_edge_duplicate_isolation_coverage": "NOT_MEASURED_FOR_ACCEPTED_CANDIDATE"
+}
