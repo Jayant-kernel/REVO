@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "scope": "external trusted integration anchor, not80 acceptance",
+  "membership_sha256": "2d304d36dd50e589da4a59b635026215dc42d13cc054c63634681c61b5779b00",
+  "lineage_sha256": "6f95e95642d88a6c0c3c349e7b33fa9cc7bdbd0a0aeddff3fe0fc824fea099b7",
+  "physical_observations_sha256": "a23494be1d83f7f445313fca2fc14e838fd26aa21541a9f17b8cedd3d742d399",
+  "original_bindings_sha256": "cd8ddc6f0c55af8e3acf0d790fccb1bd324bae54c8e7c46b2cd53bd5fb8330c9",
+  "candidate_ids": [
+    "sql.joins.requested_language_titles.v1.0d54c5975c5a.qwen3-8b.00.49d13f9284e6"
+  ],
+  "files": {
+    "lineage.json": "6f95e95642d88a6c0c3c349e7b33fa9cc7bdbd0a0aeddff3fe0fc824fea099b7",
+    "membership.json": "2d304d36dd50e589da4a59b635026215dc42d13cc054c63634681c61b5779b00",
+    "original-artifact-bindings.json": "cd8ddc6f0c55af8e3acf0d790fccb1bd324bae54c8e7c46b2cd53bd5fb8330c9",
+    "physical-observations.json": "a23494be1d83f7f445313fca2fc14e838fd26aa21541a9f17b8cedd3d742d399",
+    "snapshot.json": "a1479a4dd6678ab9ece5af4861ffb50488d2d4b636a0d70232286e995bcc5fe4",
+    "artifacts/sql.joins.requested_language_titles.v1.0d54c5975c5a.qwen3-8b.00.49d13f9284e6.raw.txt": "e23f818ab1061fe4612d4a9f879a45898a5a6c05d05aa2295008f33602de5291",
+    "artifacts/sql.joins.requested_language_titles.v1.0d54c5975c5a.qwen3-8b.00.49d13f9284e6.sql": "e23f818ab1061fe4612d4a9f879a45898a5a6c05d05aa2295008f33602de5291",
+    "golden_records/sql.joins.requested_language_titles.v1.0d54c5975c5a.qwen3-8b.00.49d13f9284e6.golden.json": "ac154d96e775732fdee40867d4316a294a410de606e0a616af41623a0a1fa921",
+    "original/runs/company-language-titles-cpu-v30-001/protocol-binding.json": "094bf4d67228fb487a3a56422ff5c66c27b8f9db1f36af617d72aab5a5963e8d",
+    "original/runs/company-language-titles-cpu-v30-001/protocol.json": "6479e1e522174b70e97ad154b772d66acb0b14e1b7b5abeb9c984248d2d7b2ab",
+    "original/runs/company-language-titles-cpu-v30-001/attempt-000/generation.json": "970f6cd809cd6f4960c8e4feb0c015abc47943679cc1974970148f9373e63afb",
+    "original/runs/company-language-titles-cpu-v30-001/attempt-000/http-response.json": "58bddbd0dd54503eb69124d3399cc00b7a4c2beabecbe08cf8f0b1fc12230987",
+    "original/runs/company-language-titles-cpu-v30-001/attempt-000/request.json": "c4a92445b7c46275d14b2319527acbb75c47bbf77e40c2f1049ea65b6437c95d",
+    "original/scratch/funnel_experiment/engineering/followup-language-pool-v30/000-execution.json": "fa77d47df76a30273d3a8c593df703b2375377b1f9bef7dfa517430532746452",
+    "original/scratch/funnel_experiment/engineering/followup-language-pool-v30/000-verification.json": "7b94de4ee73736cc1eae37dd14e7b26323ca996715f40135de4637cb3b7c45d2"
+  }
+}
