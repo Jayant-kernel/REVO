@@ -1,0 +1,13 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.1.1, pluggy-1.6.0
+rootdir: C:\Users\jayan\OneDrive\Desktop\Revo
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.15.1, flaky-3.8.1, hypothesis-6.168.1, cov-7.1.0, rerunfailures-16.7, split-0.11.0, timeout-2.4.0, xdist-3.8.0, requests-mock-1.12.1, xdoctest-1.3.2
+collected 1217 items
+
+tests\e2e\test_business_task_pipeline.py ............................... [  2%]
+................                                                         [  3%]
+tests\e2e\test_diverse_template_pipeline.py ....                         [  4%]
+tests\e2e\test_overfit_binding_e2e.py ..                                 [  4%]
+tests\e2e\test_phase3_phase4_pipeline.py 
