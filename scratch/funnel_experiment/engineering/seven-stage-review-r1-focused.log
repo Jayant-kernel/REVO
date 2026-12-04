@@ -1,0 +1,63 @@
+........................................................................ [ 80%]
+..........F.......                                                       [100%]
+================================== FAILURES ===================================
+________ test_actual_qualified_row_builds_and_roundtrips_strict_export ________
+
+tmp_path = WindowsPath('C:/Users/jayan/AppData/Local/Temp/pytest-of-jayan/pytest-482/test_actual_qualified_row_buil0')
+
+    def test_actual_qualified_row_builds_and_roundtrips_strict_export(tmp_path):
+        from scripts.engineering_pipeline import execute_sql
+        from tests.test_business_tasks import SAAS_V2_CHAINED_JOIN_SQL
+        from verified_data_factory.products.validation import validate_release
+        from verified_data_factory.quality.export import build_golden_record_id
+        from verified_data_factory.quality.models import GoldenRecord
+        from verified_data_factory.task_engine import generate_task, load_builtin_registry
+    
+        root = Path(__file__).resolve().parents[1]
+        index_path = root / "scratch/funnel_experiment/engineering/qualified-receipts-v7/index.json"
+        record = next(r for r in json.loads(index_path.read_text())["contracts"] if r["family"] == "funnel")
+        task = generate_task(load_builtin_registry().get(record["contract_id"], record["contract_version"]), 1)
+        result = execute_sql(task, SAAS_V2_CHAINED_JOIN_SQL, 1)
+        assert result["verification"]["verdict"] == "PASS"
+        task_payload = task.model_dump(mode="json")
+        schema = [t.model_dump(mode="json") for t in task.schema_]
+        rid = build_golden_record_id(task=task_payload, instruction=task.instruction, schema=schema,
+                                   candidate_solution=SAAS_V2_CHAINED_JOIN_SQL, record_schema_version="2.0")
+        golden = GoldenRecord(record_id=rid, candidate_id=result["verification"]["candidate_id"], task=task_payload,
+            instruction=task.instruction, schema_=schema, fixture=task.fixture_metadata.model_dump(mode="json"),
+            candidate_solution=SAAS_V2_CHAINED_JOIN_SQL, verification=result["verification"], quality={"decision": "GOLDEN"})
+        groups = connected_groups([golden])
+        quality = {golden.candidate_id: {"engineering_record": record, "engineering_isolation_group": groups[golden.candidate_id],
+                   "role": "TRAIN", "contamination_flags": [], "verification": {"verification_strength": "STRONG",
+                   "mutation_applicable": 3, "mutation_status": "SCORED", "mutation_score": 1.0}}}
+        snapshot = build_dataset_snapshot([golden.candidate_id], "strict-test", "1", "selection", "1")
+        config = ProductConfig(product_name="engineering-test", product_type="TRAIN", acceptance_profile="ENGINEERING_STRICT",
+            split_policy=SplitPolicy(group_by="engineering_group", train=1, public_eval=0, private_eval=0),
+            engineering_evidence_root=str(root), engineering_role_registry=str(tmp_path / "roles.json"))
+>       release = build_release(snapshot=snapshot, golden_records=[golden], quality_by_id=quality, config=config,
+                                out_dir=tmp_path / "release", factory_version="1", provenance_version="1")
+
+tests\test_engineering_export.py:69: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\verified_data_factory\products\release.py:161: in build_release
+    check_source(golden, quality_by_id.get(golden.candidate_id, {}), Path(config.engineering_evidence_root))
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+golden = GoldenRecord(record_id='sha256:850af0de240d7454fb246631897b52ca12e1c815e7282f49d26cd7379c11f494', record_schema_versio...ed_at': '2026-10-07T17:17:51.290331+00:00'}, quality={'decision': 'GOLDEN'}, dataset_role='UNKNOWN', audit_status=None)
+quality = {'engineering_record': {'contract_id': 'sql.funnel.saas_activation_payment', 'contract_version': 2, 'family': 'funnel'...ing:4a43d7385d4cf7c9984622b3a42cb5e318f271935cd40244b65ea40f5580313f', 'role': 'TRAIN', 'contamination_flags': [], ...}
+root = WindowsPath('C:/Users/jayan/OneDrive/Desktop/Revo')
+
+    def check_source(golden: Any, quality: dict[str, Any], root: Path) -> None:
+        evidence = quality.get("engineering_record")
+        if not isinstance(evidence, dict):
+            raise ProductConfigError("fresh engineering qualification record missing")
+        if (evidence.get("contract_id"), evidence.get("contract_version")) != (golden.task.get("template_id"), golden.task.get("template_version")):
+            raise ProductConfigError("engineering evidence contract/version mismatch")
+        if not qualify(root, evidence)["eligible"]:
+>           raise ProductConfigError("engineering source qualification missing or stale")
+E           verified_data_factory.products.errors.ProductConfigError: engineering source qualification missing or stale
+
+src\verified_data_factory\products\engineering.py:34: ProductConfigError
+=========================== short test summary info ===========================
+FAILED tests/test_engineering_export.py::test_actual_qualified_row_builds_and_roundtrips_strict_export
+1 failed, 89 passed in 182.19s (0:03:02)
