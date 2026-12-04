@@ -1,0 +1,19 @@
+{
+  "recorded_at": "2026-10-07T17:17:51.929344+00:00",
+  "tests": [
+    "tests/test_engineering_comparator.py",
+    "tests/test_engineering_output_authority.py",
+    "tests/test_engineering_readiness.py",
+    "tests/test_engineering_receipt_outcomes.py",
+    "tests/test_engineering_qualification_receipts.py",
+    "tests/test_engineering_strength.py",
+    "tests/test_engineering_pipeline.py",
+    "tests/test_engineering_timeout_recovery.py",
+    "tests/test_engineering_four_arm_stub.py",
+    "tests/test_engineering_isolation.py",
+    "tests/test_engineering_export.py",
+    "tests/test_engineering_score.py"
+  ],
+  "exit_code": 1,
+  "log_sha256": "0ebb4e12f898a6f28f6c9b31f8d1be6327eb9c8bdd4e4b7099269fd9ffef73cf"
+}
