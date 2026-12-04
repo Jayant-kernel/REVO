@@ -1,0 +1,19 @@
+{
+  "scope": "additional admission sampling-binding execution; original anchors/build unchanged",
+  "status": "PASS",
+  "records": [
+    {
+      "candidate_id": "sql.aggregation.fulfillment_sla_dashboard.v1.ee6cf26ee225.qwen3-8b.00.b8142874a73f",
+      "actual_request_sampling": "MATCH"
+    },
+    {
+      "candidate_id": "sql.dedup.education_grade_revisions.v2.78bb3766bf95.qwen3-8b.04.1e77446511d8",
+      "actual_request_sampling": "MATCH"
+    },
+    {
+      "candidate_id": "sql.windows.media_previous_play.v1.cd1ead8f4849.qwen3-8b.11.a9e4c8f9f042",
+      "actual_request_sampling": "MATCH"
+    }
+  ],
+  "new_model_calls": 0
+}
