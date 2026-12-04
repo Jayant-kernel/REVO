@@ -1,0 +1,91 @@
+{
+  "scope": "current qualification-capacity diagnostic, not accepted diversity or score",
+  "readiness_sha256": "51e4104c15b58bffb6b9983126d20d09368f1b65846cabbdb4d61a4d16ab0514",
+  "frozen_config_sha256": "612e004917b0d5e8b559a92c793e5111ea786e8dcaa9dd7860c49c33005cb9b0",
+  "families": [
+    {
+      "family": "aggregation",
+      "accepted_rows": 0,
+      "required_rows": 8,
+      "qualified_templates": 4,
+      "required_templates": 4,
+      "additional_qualifications_needed": 0
+    },
+    {
+      "family": "cte",
+      "accepted_rows": 0,
+      "required_rows": 8,
+      "qualified_templates": 1,
+      "required_templates": 4,
+      "additional_qualifications_needed": 3
+    },
+    {
+      "family": "deduplication",
+      "accepted_rows": 0,
+      "required_rows": 8,
+      "qualified_templates": 1,
+      "required_templates": 4,
+      "additional_qualifications_needed": 3
+    },
+    {
+      "family": "funnel",
+      "accepted_rows": 0,
+      "required_rows": 8,
+      "qualified_templates": 1,
+      "required_templates": 4,
+      "additional_qualifications_needed": 3
+    },
+    {
+      "family": "multi_joins",
+      "accepted_rows": 0,
+      "required_rows": 8,
+      "qualified_templates": 1,
+      "required_templates": 4,
+      "additional_qualifications_needed": 3
+    },
+    {
+      "family": "retention",
+      "accepted_rows": 0,
+      "required_rows": 8,
+      "qualified_templates": 1,
+      "required_templates": 4,
+      "additional_qualifications_needed": 3
+    },
+    {
+      "family": "simple_joins",
+      "accepted_rows": 0,
+      "required_rows": 8,
+      "qualified_templates": 1,
+      "required_templates": 4,
+      "additional_qualifications_needed": 3
+    },
+    {
+      "family": "subqueries",
+      "accepted_rows": 0,
+      "required_rows": 8,
+      "qualified_templates": 2,
+      "required_templates": 4,
+      "additional_qualifications_needed": 2
+    },
+    {
+      "family": "temporal",
+      "accepted_rows": 0,
+      "required_rows": 8,
+      "qualified_templates": 1,
+      "required_templates": 4,
+      "additional_qualifications_needed": 3
+    },
+    {
+      "family": "window_functions",
+      "accepted_rows": 0,
+      "required_rows": 8,
+      "qualified_templates": 1,
+      "required_templates": 4,
+      "additional_qualifications_needed": 3
+    }
+  ],
+  "additional_qualified_templates_needed": 26,
+  "accepted_records": 0,
+  "required_records": 80,
+  "materially_distinct_accepted_instructions": "NOT_MEASURED_NO_ACCEPTED_POPULATION"
+}
