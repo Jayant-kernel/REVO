@@ -1,0 +1,81 @@
+{
+  "task": "sql.subqueries.pareto_shipping@1",
+  "run": "C:\\Users\\jayan\\OneDrive\\Desktop\\Revo\\runs\\company-pareto-shipping-cpu-v30-001",
+  "elapsed_seconds": 88.01499999999942,
+  "budget_before": {
+    "physical_attempts": 26,
+    "generation_seconds": 369.62399999993795,
+    "unfinished_attempts": []
+  },
+  "budget_after": {
+    "physical_attempts": 28,
+    "generation_seconds": 400.48299999994197,
+    "unfinished_attempts": []
+  },
+  "remaining_calls": 332,
+  "remaining_seconds": 13999.517000000058,
+  "error": null,
+  "generation_report": {
+    "scope": "PARTIAL_INTERNAL_EXPERIMENT_NOT_80_ROW_ACCEPTANCE",
+    "status": "PAUSED",
+    "reason": "two same-task candidates lack STRONG admission; stop before another physical call",
+    "rows": [
+      {
+        "task_id": "sql.subqueries.pareto_shipping.v1.5505da8aaef5",
+        "family": "subqueries",
+        "generation_status": "success",
+        "origin": "LOCAL_MODEL_OUTPUT",
+        "verdict": "INCONCLUSIVE",
+        "strength": "UNKNOWN",
+        "partial_strong": false,
+        "candidate_id": "sql.subqueries.pareto_shipping.v1.5505da8aaef5.qwen3-8b.00.02876080a37c",
+        "generation_content_binding": "PASS"
+      },
+      {
+        "task_id": "sql.subqueries.pareto_shipping.v1.5505da8aaef5",
+        "family": "subqueries",
+        "generation_status": "success",
+        "origin": "LOCAL_MODEL_OUTPUT",
+        "verdict": "INCONCLUSIVE",
+        "strength": "UNKNOWN",
+        "partial_strong": false,
+        "candidate_id": "sql.subqueries.pareto_shipping.v1.5505da8aaef5.qwen3-8b.01.e0a61e59a981",
+        "generation_content_binding": "PASS"
+      }
+    ],
+    "budget_used_cumulative": {
+      "physical_attempts": 28,
+      "generation_seconds": 400.48299999994197,
+      "unfinished_attempts": []
+    },
+    "paid_cost": 0,
+    "local_monetary_compute_cost": "NOT_MEASURED",
+    "accepted_full_candidate_records": 0,
+    "human_review": "PENDING",
+    "external_sharing": "BLOCKED",
+    "live_model_runtime": {
+      "models": [
+        {
+          "name": "qwen3:8b",
+          "model": "qwen3:8b",
+          "size": 5937267997,
+          "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen3",
+            "families": [
+              "qwen3"
+            ],
+            "parameter_size": "8.2B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-10-14T22:41:45.9027117+05:30",
+          "size_vram": 0,
+          "context_length": 4096,
+          "runner": "llamacpp"
+        }
+      ]
+    }
+  }
+}
