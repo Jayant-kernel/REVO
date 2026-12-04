@@ -1,0 +1,8 @@
+{
+  "recorded_at": "2026-10-07T12:56:56.885953+00:00",
+  "tests": [
+    "tests/test_engineering_output_authority.py"
+  ],
+  "exit_code": 1,
+  "log_sha256": "0a40df5bce982495388893bc97f37cc9db6ee08beba53ad7ac888f72c94bd0fb"
+}
