@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "scope": "external trusted integration anchor, not80 acceptance",
+  "membership_sha256": "4588c1770250762868cae80770df86e76d280ca433948bb344d3cc309e3b87ce",
+  "lineage_sha256": "cf4bb8be3809b70a0dede3f37e165d41da51007574de879b2546f61d2d6cee12",
+  "physical_observations_sha256": "b5500db07a60ea904eb7300ad57e5dde071b58213a66c86850be3608c143137f",
+  "original_bindings_sha256": "08a1b9c4d408e7f40a856fdcafacb27d61c37ac8e1e3df1db62bf747749e7fff",
+  "candidate_ids": [
+    "sql.dedup.lowest_quote.v1.c5a5d681007c.qwen3-8b.00.f5fcd4f8535f"
+  ],
+  "files": {
+    "lineage.json": "cf4bb8be3809b70a0dede3f37e165d41da51007574de879b2546f61d2d6cee12",
+    "membership.json": "4588c1770250762868cae80770df86e76d280ca433948bb344d3cc309e3b87ce",
+    "original-artifact-bindings.json": "08a1b9c4d408e7f40a856fdcafacb27d61c37ac8e1e3df1db62bf747749e7fff",
+    "physical-observations.json": "b5500db07a60ea904eb7300ad57e5dde071b58213a66c86850be3608c143137f",
+    "snapshot.json": "c3da7666a7445f0dc0062e3f6d12c634664c529b301425f2209e7d1b197e7016",
+    "artifacts/sql.dedup.lowest_quote.v1.c5a5d681007c.qwen3-8b.00.f5fcd4f8535f.raw.txt": "da9c1685e99329eb329eca9cb8a4be6d20524b4130d9838fb6757ac258098cd4",
+    "artifacts/sql.dedup.lowest_quote.v1.c5a5d681007c.qwen3-8b.00.f5fcd4f8535f.sql": "0bbe6e571349f352d380085e1a1b85432d852330db0b613ec535b5f176cea033",
+    "golden_records/sql.dedup.lowest_quote.v1.c5a5d681007c.qwen3-8b.00.f5fcd4f8535f.golden.json": "591cf2b63d17a6ecb133c3aff80254e02b9702cdf344c51c3c9f46aa2978d012",
+    "original/runs/company-lowest-quote-cpu-v28-001/protocol-binding.json": "026110c20e41bc798bf94ee74cad0551607b1e2be26d072b9fb4e5010429aadd",
+    "original/runs/company-lowest-quote-cpu-v28-001/protocol.json": "f5b113042ff450caa6b0f18dc78c7115e06a3859729decb36d93c329a341d8cc",
+    "original/runs/company-lowest-quote-cpu-v28-001/attempt-000/generation.json": "1f4671b79cca34a225f0c2147087a6d82ba7b40e8abfe44aeb230a5a157f758d",
+    "original/runs/company-lowest-quote-cpu-v28-001/attempt-000/http-response.json": "6177b98a1462a071fcbb8d941e4175de999ed89308a7e316ab6d042a59bfd607",
+    "original/runs/company-lowest-quote-cpu-v28-001/attempt-000/request.json": "e7def7fddf70910858a0cf996e7c44a1ec1dffba9aa0e183983c24553495f547",
+    "original/scratch/funnel_experiment/engineering/lowest-model-pool-v29/000-execution.json": "641d4e97a003b94c04b0525361136bed482ddb9b8d665fdeb5daef7b5e639f1f",
+    "original/scratch/funnel_experiment/engineering/lowest-model-pool-v29/000-verification.json": "2945a926a6518171d857caf1256a83a984b9faf0ef26248343dd99a7ec3246eb"
+  }
+}
