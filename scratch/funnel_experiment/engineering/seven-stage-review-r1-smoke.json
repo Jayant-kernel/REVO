@@ -1,0 +1,70 @@
+{
+  "scope": "STUB_ONLY_REAL_EVALUATOR_AND_RESUME; not catalog or release certification",
+  "first": {
+    "mode": "STUB_ONLY_REAL_EVALUATOR",
+    "arms": [
+      {
+        "arm": "pinned-baseline",
+        "new_provider_calls": 6,
+        "verified_passes": 3
+      },
+      {
+        "arm": "pinned-feedback",
+        "new_provider_calls": 3,
+        "initial_candidates_reused": 6,
+        "rescues": 3
+      },
+      {
+        "arm": "qwen-baseline",
+        "new_provider_calls": 6,
+        "verified_passes": 3
+      },
+      {
+        "arm": "qwen-feedback",
+        "new_provider_calls": 3,
+        "initial_candidates_reused": 6,
+        "rescues": 3
+      }
+    ],
+    "model_network_calls": 0,
+    "provider_calls": 18,
+    "actual_prompt_scan": "PASS"
+  },
+  "resume": {
+    "mode": "STUB_ONLY_REAL_EVALUATOR",
+    "arms": [
+      {
+        "arm": "pinned-baseline",
+        "new_provider_calls": 6,
+        "verified_passes": 3
+      },
+      {
+        "arm": "pinned-feedback",
+        "new_provider_calls": 3,
+        "initial_candidates_reused": 6,
+        "rescues": 3
+      },
+      {
+        "arm": "qwen-baseline",
+        "new_provider_calls": 6,
+        "verified_passes": 3
+      },
+      {
+        "arm": "qwen-feedback",
+        "new_provider_calls": 3,
+        "initial_candidates_reused": 6,
+        "rescues": 3
+      }
+    ],
+    "model_network_calls": 0,
+    "provider_calls": 18,
+    "actual_prompt_scan": "PASS"
+  },
+  "physical_calls_before_resume": 18,
+  "physical_calls_after_resume": 18,
+  "source_manifest_match": true,
+  "model_network_calls": 0,
+  "logs_root": "C:\\Users\\jayan\\AppData\\Local\\Temp\\opencode\\revo-seven-stage-smoke-r1",
+  "status": "PASS",
+  "full_regression_status": "FAIL; see phase10r2-certification.json"
+}
