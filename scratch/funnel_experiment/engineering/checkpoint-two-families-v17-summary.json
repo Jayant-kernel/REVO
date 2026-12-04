@@ -1,0 +1,576 @@
+{
+  "scope": "current source/artifact/authority binding plus summary of previously executed v17 SQL receipts",
+  "probe_path": "C:\\Users\\jayan\\AppData\\Local\\Temp\\opencode\\revo_checkpoint_two_families_summary.py",
+  "probe_sha256": "85ebec53000a73ae2fa3ca30838f0886aa0b843673a2a7eeab5e55b2e18967a0",
+  "catalog_path": "scratch/funnel_experiment/engineering/catalog-two-families-v17.json",
+  "catalog_sha256": "239aa63ca69788d9a1d506f4ca6f65b921651f6bbb47cc7c5dd1666310129a56",
+  "population": 57,
+  "counts": {
+    "FULLY_VERIFIED": 5,
+    "QUARANTINED": 52
+  },
+  "qualified_families": [
+    "aggregation",
+    "funnel",
+    "simple_joins",
+    "subqueries"
+  ],
+  "missing_families": [
+    "cte",
+    "deduplication",
+    "multi_joins",
+    "retention",
+    "temporal",
+    "window_functions"
+  ],
+  "contracts": [
+    {
+      "contract_id": "sql.aggregation.fulfillment_sla_dashboard",
+      "contract_version": 1,
+      "family": "aggregation",
+      "categories": {
+        "rules": {
+          "checks_run": 20,
+          "metrics": {
+            "covered_rules": 27,
+            "domain_rules": 6,
+            "semantic_rules": 21
+          }
+        },
+        "named_tests": {
+          "checks_run": 1,
+          "metrics": {
+            "failed": 0,
+            "passed": 1
+          }
+        },
+        "relations": {
+          "checks_run": 8,
+          "metrics": {
+            "discriminating": 2,
+            "executed": 2,
+            "failed": 0
+          }
+        },
+        "mutation": {
+          "checks_run": 18,
+          "metrics": {
+            "rule_coverage": 1,
+            "semantic_kills": 9,
+            "valid_non_equivalent": 9
+          }
+        },
+        "challenge": {
+          "checks_run": 23,
+          "metrics": {
+            "false_acceptances": 0,
+            "false_rejections": 0,
+            "qualified_correct": 3,
+            "witnessed_wrong": 20
+          }
+        },
+        "fixture_diversity": {
+          "checks_run": 4,
+          "metrics": {
+            "distinct_contents": 4,
+            "seed_cases": 3
+          }
+        },
+        "fuzz": {
+          "checks_run": 2700,
+          "metrics": {
+            "divergences": 0,
+            "observed_coverage_pass": true,
+            "valid_random_cases": 900
+          },
+          "observed_counts": {
+            "1": {
+              "cancelled": 300,
+              "deadline_equal": 247,
+              "delivered": 298,
+              "excluded_year": 300,
+              "late": 249,
+              "multiple_warehouses": 300,
+              "on_time": 291,
+              "unresolved": 300
+            },
+            "43": {
+              "cancelled": 300,
+              "deadline_equal": 240,
+              "delivered": 296,
+              "excluded_year": 300,
+              "late": 239,
+              "multiple_warehouses": 300,
+              "on_time": 288,
+              "unresolved": 300
+            },
+            "94001": {
+              "cancelled": 300,
+              "deadline_equal": 252,
+              "delivered": 298,
+              "excluded_year": 300,
+              "late": 254,
+              "multiple_warehouses": 300,
+              "on_time": 288,
+              "unresolved": 300
+            }
+          }
+        }
+      }
+    },
+    {
+      "contract_id": "sql.aggregation.manufacturing_line_scrap",
+      "contract_version": 1,
+      "family": "aggregation",
+      "categories": {
+        "rules": {
+          "checks_run": 16,
+          "metrics": {
+            "covered_rules": 23,
+            "domain_rules": 8,
+            "semantic_rules": 15
+          }
+        },
+        "named_tests": {
+          "checks_run": 1,
+          "metrics": {
+            "failed": 0,
+            "passed": 1
+          }
+        },
+        "relations": {
+          "checks_run": 8,
+          "metrics": {
+            "discriminating": 2,
+            "executed": 2,
+            "failed": 0
+          }
+        },
+        "mutation": {
+          "checks_run": 16,
+          "metrics": {
+            "rule_coverage": 1,
+            "semantic_kills": 8,
+            "valid_non_equivalent": 8
+          }
+        },
+        "challenge": {
+          "checks_run": 26,
+          "metrics": {
+            "false_acceptances": 0,
+            "false_rejections": 0,
+            "qualified_correct": 3,
+            "witnessed_wrong": 20
+          }
+        },
+        "fixture_diversity": {
+          "checks_run": 4,
+          "metrics": {
+            "distinct_contents": 4,
+            "seed_cases": 3
+          }
+        },
+        "fuzz": {
+          "checks_run": 2700,
+          "metrics": {
+            "divergences": 0,
+            "observed_coverage_pass": true,
+            "valid_random_cases": 900
+          },
+          "observed_counts": {
+            "1": {
+              "eligible_rows": 300,
+              "excluded_status": 300,
+              "excluded_year": 300,
+              "multiple_groups": 300,
+              "negative_amounts": 300,
+              "zero_amounts": 206
+            },
+            "43": {
+              "eligible_rows": 299,
+              "excluded_status": 300,
+              "excluded_year": 300,
+              "multiple_groups": 300,
+              "negative_amounts": 300,
+              "zero_amounts": 183
+            },
+            "94001": {
+              "eligible_rows": 297,
+              "excluded_status": 300,
+              "excluded_year": 300,
+              "multiple_groups": 300,
+              "negative_amounts": 300,
+              "zero_amounts": 179
+            }
+          }
+        }
+      }
+    },
+    {
+      "contract_id": "sql.funnel.saas_activation_payment",
+      "contract_version": 2,
+      "family": "funnel",
+      "categories": {
+        "rules": {
+          "checks_run": 32,
+          "metrics": {
+            "covered_rules": 36,
+            "domain_rules": 10,
+            "semantic_rules": 26
+          }
+        },
+        "named_tests": {
+          "checks_run": 1,
+          "metrics": {
+            "failed": 0,
+            "passed": 1
+          }
+        },
+        "relations": {
+          "checks_run": 8,
+          "metrics": {
+            "discriminating": 2,
+            "executed": 2,
+            "failed": 0
+          }
+        },
+        "mutation": {
+          "checks_run": 30,
+          "metrics": {
+            "rule_coverage": 1,
+            "semantic_kills": 15,
+            "valid_non_equivalent": 15
+          }
+        },
+        "challenge": {
+          "checks_run": 25,
+          "metrics": {
+            "false_acceptances": 0,
+            "false_rejections": 0,
+            "qualified_correct": 3,
+            "witnessed_wrong": 22
+          }
+        },
+        "fixture_diversity": {
+          "checks_run": 4,
+          "metrics": {
+            "distinct_contents": 4,
+            "seed_cases": 3
+          }
+        },
+        "fuzz": {
+          "checks_run": 2700,
+          "metrics": {
+            "divergences": 0,
+            "observed_coverage_pass": true,
+            "valid_random_cases": 900
+          },
+          "observed_counts": {
+            "1": {
+              "cancelled": 299,
+              "completed": 118,
+              "early_later_steps": 299,
+              "incomplete": 300,
+              "multiple_entities": 300,
+              "multiple_groups": 296,
+              "out_of_scope_only_groups": 32,
+              "repeated_steps": 292,
+              "same_timestamp_ties": 295,
+              "skipped_steps": 204,
+              "year_boundaries": 297,
+              "zero_completion_groups": 300
+            },
+            "43": {
+              "cancelled": 297,
+              "completed": 112,
+              "early_later_steps": 297,
+              "incomplete": 298,
+              "multiple_entities": 300,
+              "multiple_groups": 290,
+              "out_of_scope_only_groups": 28,
+              "repeated_steps": 289,
+              "same_timestamp_ties": 295,
+              "skipped_steps": 192,
+              "year_boundaries": 296,
+              "zero_completion_groups": 297
+            },
+            "94001": {
+              "cancelled": 298,
+              "completed": 112,
+              "early_later_steps": 299,
+              "incomplete": 298,
+              "multiple_entities": 300,
+              "multiple_groups": 293,
+              "out_of_scope_only_groups": 33,
+              "repeated_steps": 298,
+              "same_timestamp_ties": 297,
+              "skipped_steps": 191,
+              "year_boundaries": 294,
+              "zero_completion_groups": 297
+            }
+          }
+        }
+      }
+    },
+    {
+      "contract_id": "sql.joins.saas_paid_invoices",
+      "contract_version": 1,
+      "family": "simple_joins",
+      "categories": {
+        "rules": {
+          "checks_run": 20,
+          "metrics": {
+            "covered_rules": 30,
+            "domain_rules": 9,
+            "semantic_rules": 21
+          }
+        },
+        "named_tests": {
+          "checks_run": 1,
+          "metrics": {
+            "failed": 0,
+            "passed": 1
+          }
+        },
+        "relations": {
+          "checks_run": 8,
+          "metrics": {
+            "discriminating": 2,
+            "executed": 2,
+            "failed": 0
+          }
+        },
+        "mutation": {
+          "checks_run": 20,
+          "metrics": {
+            "rule_coverage": 1,
+            "semantic_kills": 10,
+            "valid_non_equivalent": 10
+          }
+        },
+        "challenge": {
+          "checks_run": 25,
+          "metrics": {
+            "false_acceptances": 0,
+            "false_rejections": 0,
+            "qualified_correct": 3,
+            "witnessed_wrong": 22
+          }
+        },
+        "fixture_diversity": {
+          "checks_run": 4,
+          "metrics": {
+            "distinct_contents": 4,
+            "seed_cases": 3
+          }
+        },
+        "fuzz": {
+          "checks_run": 2700,
+          "metrics": {
+            "divergences": 0,
+            "observed_coverage_pass": true,
+            "valid_random_cases": 900
+          },
+          "observed_counts": {
+            "1": {
+              "dec_last": 300,
+              "duplicate_account": 300,
+              "duplicate_invoice": 300,
+              "inactive": 300,
+              "jan_first": 300,
+              "multiple_invoices": 300,
+              "negative_amount": 300,
+              "next_year": 300,
+              "orderless_account": 300,
+              "orphan": 300,
+              "prior_year": 300,
+              "qualifying": 300,
+              "unpaid": 300,
+              "zero_amount": 300
+            },
+            "43": {
+              "dec_last": 300,
+              "duplicate_account": 300,
+              "duplicate_invoice": 300,
+              "inactive": 300,
+              "jan_first": 300,
+              "multiple_invoices": 300,
+              "negative_amount": 300,
+              "next_year": 300,
+              "orderless_account": 300,
+              "orphan": 300,
+              "prior_year": 300,
+              "qualifying": 300,
+              "unpaid": 300,
+              "zero_amount": 300
+            },
+            "94001": {
+              "dec_last": 300,
+              "duplicate_account": 300,
+              "duplicate_invoice": 300,
+              "inactive": 300,
+              "jan_first": 300,
+              "multiple_invoices": 300,
+              "negative_amount": 300,
+              "next_year": 300,
+              "orderless_account": 300,
+              "orphan": 300,
+              "prior_year": 300,
+              "qualifying": 300,
+              "unpaid": 300,
+              "zero_amount": 300
+            }
+          }
+        }
+      }
+    },
+    {
+      "contract_id": "sql.subqueries.exists",
+      "contract_version": 2,
+      "family": "subqueries",
+      "categories": {
+        "rules": {
+          "checks_run": 20,
+          "metrics": {
+            "covered_rules": 28,
+            "domain_rules": 9,
+            "semantic_rules": 19
+          }
+        },
+        "named_tests": {
+          "checks_run": 1,
+          "metrics": {
+            "failed": 0,
+            "passed": 1
+          }
+        },
+        "relations": {
+          "checks_run": 8,
+          "metrics": {
+            "discriminating": 2,
+            "executed": 2,
+            "failed": 0
+          }
+        },
+        "mutation": {
+          "checks_run": 20,
+          "metrics": {
+            "rule_coverage": 1,
+            "semantic_kills": 10,
+            "valid_non_equivalent": 10
+          }
+        },
+        "challenge": {
+          "checks_run": 26,
+          "metrics": {
+            "false_acceptances": 0,
+            "false_rejections": 0,
+            "qualified_correct": 3,
+            "witnessed_wrong": 23
+          }
+        },
+        "fixture_diversity": {
+          "checks_run": 4,
+          "metrics": {
+            "distinct_contents": 4,
+            "seed_cases": 3
+          }
+        },
+        "fuzz": {
+          "checks_run": 2700,
+          "metrics": {
+            "divergences": 0,
+            "observed_coverage_pass": true,
+            "valid_random_cases": 900
+          },
+          "observed_counts": {
+            "1": {
+              "dec_last": 300,
+              "duplicate_customer": 300,
+              "jan_first": 300,
+              "multiple_qualifying": 300,
+              "next_year": 300,
+              "nonqualifying_customer": 300,
+              "nullable_country": 300,
+              "orderless_customer": 300,
+              "orphan": 300,
+              "prior_year": 300,
+              "qualifying": 300,
+              "threshold_below": 300,
+              "threshold_equal": 300,
+              "wrong_status": 300
+            },
+            "43": {
+              "dec_last": 300,
+              "duplicate_customer": 300,
+              "jan_first": 300,
+              "multiple_qualifying": 300,
+              "next_year": 300,
+              "nonqualifying_customer": 300,
+              "nullable_country": 300,
+              "orderless_customer": 300,
+              "orphan": 300,
+              "prior_year": 300,
+              "qualifying": 300,
+              "threshold_below": 300,
+              "threshold_equal": 300,
+              "wrong_status": 300
+            },
+            "94001": {
+              "dec_last": 300,
+              "duplicate_customer": 300,
+              "jan_first": 300,
+              "multiple_qualifying": 300,
+              "next_year": 300,
+              "nonqualifying_customer": 300,
+              "nullable_country": 300,
+              "orderless_customer": 300,
+              "orphan": 300,
+              "prior_year": 300,
+              "qualifying": 300,
+              "threshold_below": 300,
+              "threshold_equal": 300,
+              "wrong_status": 300
+            }
+          }
+        }
+      }
+    }
+  ],
+  "v16_freshness_denials": [
+    {
+      "contract_id": "sql.aggregation.fulfillment_sla_dashboard",
+      "reason": "missing or stale core source dependency"
+    },
+    {
+      "contract_id": "sql.aggregation.manufacturing_line_scrap",
+      "reason": "missing or stale core source dependency"
+    },
+    {
+      "contract_id": "sql.funnel.saas_activation_payment",
+      "reason": "missing or stale core source dependency"
+    }
+  ],
+  "original_quarantine_manifest_unchanged": true,
+  "remaining_semantic_cases": [
+    "sql.cte.logistics_depot_delay",
+    "sql.cte.saas_mrr_changes",
+    "sql.dedup.payments_latest_profile",
+    "sql.dedup.refund_prefer_approved",
+    "sql.joins.clinic_scheduled_clinician",
+    "sql.joins.education_completed_enrollment",
+    "sql.joins.manufacturing_approved_supplier",
+    "sql.joins.payments_country_transfer",
+    "sql.retention.clinic_followup_window",
+    "sql.retention.media_week_two_return",
+    "sql.subqueries.payments_no_settlement",
+    "sql.subqueries.support_unresolved_reopen",
+    "sql.temporal.inventory_daily_stock",
+    "sql.temporal.saas_trial_activation",
+    "sql.windows.logistics_previous_stop",
+    "sql.windows.payments_risk_rank"
+  ],
+  "accepted_forward_dataset_records": 0,
+  "engineering_score": "NOT_COMPUTABLE",
+  "authorship": "differential verification; independent authorship unproven"
+}
