@@ -1,0 +1,89 @@
+{
+  "scope": "qualification capacity only, not accepted diversity or score",
+  "readiness_sha256": "35b36d74bd18bf821b2f0d935abca20a7ac15fb7c86a1799e82d24b097ea8cf6",
+  "families": [
+    {
+      "family": "aggregation",
+      "qualified_templates": 4,
+      "minimum_templates": 4,
+      "remaining_template_slots": 0,
+      "accepted_rows": 0,
+      "target_rows": 8
+    },
+    {
+      "family": "cte",
+      "qualified_templates": 2,
+      "minimum_templates": 4,
+      "remaining_template_slots": 2,
+      "accepted_rows": 0,
+      "target_rows": 8
+    },
+    {
+      "family": "deduplication",
+      "qualified_templates": 1,
+      "minimum_templates": 4,
+      "remaining_template_slots": 3,
+      "accepted_rows": 0,
+      "target_rows": 8
+    },
+    {
+      "family": "funnel",
+      "qualified_templates": 1,
+      "minimum_templates": 4,
+      "remaining_template_slots": 3,
+      "accepted_rows": 0,
+      "target_rows": 8
+    },
+    {
+      "family": "multi_joins",
+      "qualified_templates": 1,
+      "minimum_templates": 4,
+      "remaining_template_slots": 3,
+      "accepted_rows": 0,
+      "target_rows": 8
+    },
+    {
+      "family": "retention",
+      "qualified_templates": 1,
+      "minimum_templates": 4,
+      "remaining_template_slots": 3,
+      "accepted_rows": 0,
+      "target_rows": 8
+    },
+    {
+      "family": "simple_joins",
+      "qualified_templates": 1,
+      "minimum_templates": 4,
+      "remaining_template_slots": 3,
+      "accepted_rows": 0,
+      "target_rows": 8
+    },
+    {
+      "family": "subqueries",
+      "qualified_templates": 2,
+      "minimum_templates": 4,
+      "remaining_template_slots": 2,
+      "accepted_rows": 0,
+      "target_rows": 8
+    },
+    {
+      "family": "temporal",
+      "qualified_templates": 1,
+      "minimum_templates": 4,
+      "remaining_template_slots": 3,
+      "accepted_rows": 0,
+      "target_rows": 8
+    },
+    {
+      "family": "window_functions",
+      "qualified_templates": 1,
+      "minimum_templates": 4,
+      "remaining_template_slots": 3,
+      "accepted_rows": 0,
+      "target_rows": 8
+    }
+  ],
+  "remaining_template_slots": 25,
+  "accepted_rows": 0,
+  "target_rows": 80
+}
